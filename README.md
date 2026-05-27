@@ -59,7 +59,7 @@ where the Laplacian is approximated on a Cartesian grid.
 Fixed boundary:
 
 $$
-u = 0
+u(x=0,y) = u(x,y=L) = 0
 $$
 
 ### Neumann
