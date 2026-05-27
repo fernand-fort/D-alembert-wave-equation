@@ -4,7 +4,7 @@ Numerical simulation of the 2D wave equation using finite differences.
 
 ## Overview
 
-This project simulates wave propagation in a 2D domain using an explicit finite-difference scheme.
+This project simulates wave propagation in a 2D domain using an explicit finite-difference scheme. The wave equation is a second-order linear partial differential equation broadly used in physics to describe waves, such as electromagnetic waves and mechanical waves.
 
 Implemented features:
 
@@ -20,16 +20,22 @@ Implemented features:
 The simulated equation is:
 
 $$
-u_{tt} = c^2 \Delta u
+\Delta u - \frac{1}{c^2} \frac{\partial^2 u}{\partial t^2} = 0
 $$
 
-with
+where
+
+$c$ is a fixed non-negative real coefficient representing the propagation speed of the wave
+
+$u$ is a scalar field representing the displacement or, more generally, the conserved quantity (e.g. pressure or density)
+
+$\Delta$ is the Laplace operator, defined by 
 
 $$
-\Delta u =
-\frac{\partial^2 u}{\partial x^2}
+\Delta  =
+\frac{\partial^2 }{\partial x^2}
 +
-\frac{\partial^2 u}{\partial y^2}
+\frac{\partial^2 }{\partial y^2}
 $$
 
 ---
