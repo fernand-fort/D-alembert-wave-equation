@@ -1,4 +1,4 @@
-# 2D Wave Equation Simulation
+# Wave Equation Simulation
 
 Numerical simulation of the 2D wave equation using finite differences.
 
