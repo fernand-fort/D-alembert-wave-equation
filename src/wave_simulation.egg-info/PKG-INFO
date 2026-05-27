@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: wave-simulation
+Version: 0.1.0
+Summary: 2D wave equation numerical solver
+Author: fernand-fort
+Requires-Dist: numpy
+Requires-Dist: matplotlib

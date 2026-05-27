@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/wave_sim/__init__.py
+src/wave_sim/config.py
+src/wave_sim/initial_conditions.py
+src/wave_sim/laplacian.py
+src/wave_sim/simulation.py
+src/wave_sim/solver.py
+src/wave_sim/visualization.py
+src/wave_simulation.egg-info/PKG-INFO
+src/wave_simulation.egg-info/SOURCES.txt
+src/wave_simulation.egg-info/dependency_links.txt
+src/wave_simulation.egg-info/requires.txt
+src/wave_simulation.egg-info/top_level.txt
